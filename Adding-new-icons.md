@@ -7,7 +7,7 @@ To add a new SVG icon in the kendo-icons repo, the steps below should be followe
 * **width="512"** and **height="512"** set to the `<svg>` element.
 
 1. Stage and commit the changes.
-1. Run `npm run update-icons` to update the `icons.json` and `icons-list.jcon` files.
+1. Run `npm run update-icons` to update the `icons.json` and `icons-list.json` files.
 1. Open the `icons.json` and fill in the relevant icon categories for the newly added icon, e.g:
     ```
       {
