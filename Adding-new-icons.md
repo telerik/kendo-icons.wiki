@@ -7,7 +7,7 @@ Adding a new icon to the kendo-icons repository is a two step process:
 
 ## Create the Icon
 
-1. Create your icon in Adobe Illustrator and follow the guidelines described in https://www.telerik.com/design-system/docs/foundation/iconography/svg-icons/
+1. Create your icon in Adobe Illustrator and follow the guidelines described in https://www.telerik.com/design-system/docs/foundation/iconography/styles-and-guidelines/
 2. The final file is saved (exported) together with the canvas and these properties: 
 <img src="https://github.com/telerik/web-components-ux/assets/52446546/ba24ed10-b2c9-408f-8299-c1d924f25396" width="460px">
 
