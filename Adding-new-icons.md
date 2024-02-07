@@ -4,6 +4,7 @@ Adding a new icon to the kendo-icons repository is a two step process:
 
 * [Create the Icon as SVG](#create-the-icon)
 * [Commit the Icon to the repository](#commit-the-icon-to-the-repository)
+* [Generate Icons Metadata](#generate-icons-metadata)
 
 ## Create the Icon
 
@@ -13,10 +14,13 @@ Adding a new icon to the kendo-icons repository is a two step process:
 
 ## Commit the Icon to the repository
 
-To add a new SVG icon in the kendo-icons repo, the steps below should be followed:
-1. Create a new branch from develop by running `git checkout -b branch-name`.
+1. Create a Branch with a meaningful name (e.g. "sparkles") and a meaningful commit message (e.g. "feat: add sparkles icon").
 1. Copy the newly created SVG icon in the `src/telerik-icons/solid` folder.
-1. Stage and commit the changes.
+1. Create a Pull Request from the new branch and specify the category in which the icon should be, as well as alias names if any in a comment.
+1. The Front-End team is automatically assigned for pull request review and will handle the metadata generation(described in next steps).
+
+## Generate Icons Metadata
+
 1. Run `npm run update-icons` to update the `icons.json` and `icons-list.json` files.
 1. Open the `icons.json` and fill in the relevant icon categories for the newly added icon, e.g:
     ```
@@ -32,7 +36,6 @@ To add a new SVG icon in the kendo-icons repo, the steps below should be followe
 1. Fill in the aliases and ligatures fields (if there are any).
 1. Stage and commit* the updated `icons.json` and `icons-list.json`.
 1. Push the changes.
-1. Create a Pull Request.
 1. After the new icon and the updated files are pushed, an additional commit will be automatically generated with the updated font and styles referencing the new icon.
 
 *Please follow the commit message guidelines described here: [Commit Message Guidelines Wiki](https://github.com/telerik/kendo-themes/wiki/Commit-Message-Guidelines).
