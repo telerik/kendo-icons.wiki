@@ -19,6 +19,12 @@ Adding a new icon to the kendo-icons repository is a two step process:
 1. Create a Pull Request from the new branch and specify the category in which the icon should be, as well as alias names if any in a comment.
 1. The Front-End team is automatically assigned for pull request review and will handle the metadata generation(described in next steps).
 
+> [!NOTE] 
+> Each SVG should contain the following:
+> * `<?xml version="1.0" encoding="utf-8"?>`.
+> * Width, height and viewBox - `<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">`.
+> * Only one `<path...>` inside.
+
 ## Generate Icons Metadata
 
 1. Run `npm run update-icons` to update the `icons.json` and `icons-list.json` files.
